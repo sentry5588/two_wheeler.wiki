@@ -14,6 +14,7 @@ Pure raw data from acceleration
 ## Wiring for GY521
 
 Here is the wiring connection between GY521 and Arduino
+
 GY521 | Arduino
 
 ## test
