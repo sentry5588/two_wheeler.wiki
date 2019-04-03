@@ -9,4 +9,19 @@ Pure integration from the gyro
 ## Method 2
 Pure raw data from acceleration
 
-## Method 3
+# Wiring
+
+## Wiring for GY521
+
+Here is the wiring connection between GY521 and Arduino
+GY521 | Arduino
+---------------------
+Vcc | Vcc 3.3V
+GND | GND
+SCL | SCL 21
+SDA | SDA 20
+XCL (not connected)
+XDA (not connected)
+AD0 (not connected)
+INT | PIN2
+----------------------
