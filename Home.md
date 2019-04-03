@@ -16,9 +16,7 @@ Pure raw data from acceleration
 Here is the wiring connection between GY521 and Arduino
 
 GY521 | Arduino
-
-## test
----------------------
+----------------------
 Vcc | Vcc 3.3V
 GND | GND
 SCL | SCL 21
