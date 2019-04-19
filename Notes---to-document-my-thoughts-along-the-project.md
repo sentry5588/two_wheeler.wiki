@@ -1,0 +1,16 @@
+# 2019 04 10
+## MPU6050 Gyroscope calibration
+The first method to estimate robot position is to use the MPU6050 gyro reading only. It's noticed that when the sensor is not moving (on the table), the angular position keeps accumulating. This is due to the gyro reading (angular velocity) is not at 0. It needs calibration.
+
+Calibration Method:
+Put the MPU6050 gyro on the table (where it's not moving). Record gyro readings in x, y, and z directions for a mount of time (x1 ... x1000, y1 ... y1000, and z1 ... z1000). Find the average offsets x_offset, y_offset, and z_offset. Once data is read from the sensor, subtract the offsets.
+
+x_offset = average(x1, ..., x1000)
+y_offset = average(y1, ..., y1000)
+z_offset = average(z1, ..., z1000)
+
+
+
+![f1]
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl= x_{offset} = \frac{1}{N}\sum_{i=1}^{N} x_i
