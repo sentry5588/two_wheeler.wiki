@@ -1,5 +1,7 @@
 # Total cost so far ... CAD $110
 
+In case anyone would like to build a similar robot; here is my list of materials.
+
 ## Material purchased:
 
 Prices in Canadian Dollars
