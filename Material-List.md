@@ -1,0 +1,42 @@
+# Total cost so far ... CAD $110
+
+## Material purchased:
+
+Prices in Canadian Dollars
+
+$15x2=$30 - NEMA 17 stepper motor, 1.5A, bipolar (x2)
+
+$4.5x2=$9 - NEMA 17 stepper motor mounting bracket (x2)
+
+$3.5x2=$7 - 5mm Brass Hex Mounting Hub (to couple NEMA 17 and BaneBots wheel together) (x2)
+
+$4x2=$8 - BaneBots Wheel, 2-3/8" x 0.4", 1/2" Hex Mount, 30A, Black/Green (x2)
+
+$1x2=$2 - A4988 driver (x2)
+
+$13 - HDPE sheet (1/4" inch thick) for chassis
+
+$4 - M3 x 20mm Hex Standoff Mounting Kit (10pk) To mount Arduino etc to chassis
+
+$15 - Screws and Nuts Mounting Kit
+
+$15 - Arduino Mega 2560
+
+$2 - GY521 (MPU6050) IMU
+
+### MISC (total <$5): 
+
+100 uF capacitors for A4988 and motor connection
+
+Fuse (for Arduino protection)
+
+Fuse holder
+
+LED lights (for debug and robot status display)
+
+## Material already at hand:
+18650 batteries (salvaged from old laptop)
+
+Breadboard
+
+18650 battery holders
