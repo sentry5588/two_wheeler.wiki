@@ -37,7 +37,7 @@ Fuse holder
 LED lights (for debug and robot status display)
 
 ## Material already at hand:
-18650 batteries (salvaged from old laptop)
+18650 batteries (salvaged from an old laptop)
 
 Breadboard
 
