@@ -13,4 +13,4 @@ z_offset = average(z1, ..., z1000)
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl= x_{offset} = \frac{1}{N}\sum_{i=1}^{N} x_i
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=x_{offset}=\frac{1}{N}\sum_{i=1}^{N}x_i
