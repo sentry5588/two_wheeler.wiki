@@ -1,4 +1,4 @@
-# Total cost so far ... CAD $110
+# Total cost so far ... CAD $115
 
 In case anyone would like to build a similar robot; here is my list of materials.
 
@@ -25,6 +25,8 @@ $15 - Screws and Nuts Mounting Kit
 $15 - Arduino Mega 2560
 
 $2 - GY521 (MPU6050) IMU
+
+$5 - HC-05 Bluetooth module
 
 ### MISC (total <$5): 
 
