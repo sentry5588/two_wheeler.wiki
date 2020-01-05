@@ -1,4 +1,4 @@
-# Total cost so far ... CAD $190
+# Total cost so far ... CAD $185
 
 In case anyone would like to build a similar robot; here is my list of materials.
 
@@ -25,8 +25,6 @@ $15 - Screws and Nuts Mounting Kit
 $90 - Raspberry Pi 4
 
 $2 - GY521 (MPU6050) IMU
-
-$5 - HC-05 Bluetooth module
 
 ### MISC (total <$5): 
 
