@@ -1,4 +1,4 @@
-# Total cost so far ... CAD $115
+# Total cost so far ... CAD $190
 
 In case anyone would like to build a similar robot; here is my list of materials.
 
@@ -22,7 +22,7 @@ $4 - M3 x 20mm Hex Standoff Mounting Kit (10pk) To mount Arduino etc to chassis
 
 $15 - Screws and Nuts Mounting Kit
 
-$15 - Arduino Mega 2560
+$90 - Raspberry Pi 4
 
 $2 - GY521 (MPU6050) IMU
 
