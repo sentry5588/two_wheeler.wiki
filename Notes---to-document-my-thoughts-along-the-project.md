@@ -1,3 +1,8 @@
+# 2020 01 04
+It's been a while. Yes, I have not give up yet.
+
+Managing lots of applications and functions in Arduino has been a headache. I decided to switch from implementing everything myself on Arduino to ROS on Raspberry Pi. The new setup can save my time on: logging data (use rosbag); wireless communication (either wifi bluetooth) without using HC-05.
+
 # 2019 07 23
 I am about the put things together into the robot frame, I realized there is too many stuff. They hardly fit in.
 
