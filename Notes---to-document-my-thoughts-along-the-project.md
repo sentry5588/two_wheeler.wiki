@@ -9,7 +9,7 @@ I've created a ROS package to read MPU6050 data. I've calibrated the sensor for 
 ![Complementary Filter for Pitch Angle Estimation](https://github.com/sentry5588/two_wheeler/blob/master/analysis/complementary_filter_result.png)
 
 ## 2020 12 04
-After mounting the power supply, I've completed the robot physical build.
+After mounting the power supply, I've completed the robot build.
 
 ## 2020 01 04
 It's been a while. No, I have not give up yet.
