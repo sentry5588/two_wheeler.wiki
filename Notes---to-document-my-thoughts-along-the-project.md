@@ -1,7 +1,15 @@
 # 2020 12 10
-I've created a ROS package to read MPU6050 data. I've calibrated the sensor for mounting bias. I've also created a complementary filter for the pitch angle. Adding the last power supply, so I've completed the robot assembly. 
+More challenges. Solution - AD9833 (GY9833).
 
-I found out that using RPI 4B to drive the motor directly is not easy. It involves 
+I found out that using RPI 4B to drive the motor directly is not easy. It involves setting run permissions for ROS executable. The hardware PWM channels on RPI also have limitations. It can only apply one base frequency to both GPIO 12, 13, 18, and 19. In order to have a smooth steering, it's necessary to 
+
+# 2020 12 08
+I've created a ROS package to read MPU6050 data. I've calibrated the sensor for mounting bias. I've also created a complementary filter for the pitch angle.
+
+![Complementary Filter for Pitch Angle Estimation](https://github.com/sentry5588/two_wheeler/blob/master/analysis/complementary_filter_result.png)
+
+# 2020 12 04
+After mounting the power supply, I've completed the robot physical build.
 
 # 2020 01 04
 It's been a while. No, I have not give up yet.
