@@ -1,3 +1,8 @@
+# 2020 12 10
+I've created a ROS package to read MPU6050 data. I've calibrated the sensor for mounting bias. I've also created a complementary filter for the pitch angle. Adding the last power supply, so I've completed the robot assembly. 
+
+I found out that using RPI 4B to drive the motor directly is not easy. It involves 
+
 # 2020 01 04
 It's been a while. No, I have not give up yet.
 
