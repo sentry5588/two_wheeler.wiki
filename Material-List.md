@@ -1,4 +1,4 @@
-# Total cost so far ... CAD $185
+# Total cost so far ... CAD $193
 
 In case anyone would like to build a similar robot; here is my list of materials.
 
@@ -25,6 +25,8 @@ $15 - Screws and Nuts Mounting Kit
 $90 - Raspberry Pi 4
 
 $2 - GY521 (MPU6050) IMU
+
+$4x2=$8 - GY9833 (AD9833) PWM generator to convert RPI command into PWM to drive A4988 stepper motor drives
 
 ### MISC (total <$5): 
 
