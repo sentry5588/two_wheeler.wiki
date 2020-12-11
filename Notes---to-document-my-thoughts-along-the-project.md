@@ -1,7 +1,5 @@
 ## 2020 12 10
-More challenges. Solution - AD9833 (GY9833).
-
-I found out that using RPI 4B to drive the motor directly is not easy. It involves setting run permissions for ROS executable. The hardware PWM channels on RPI also have limitations. It can only apply one base frequency to both GPIO 12, 13, 18, and 19. In order to have a smooth steering, it's necessary to 
+I found out that using RPI 4B to drive the motor directly is not easy. It involves setting run permissions for ROS executable. The hardware PWM channels on RPI also have limitations. It can only apply one base frequency to both GPIO 12, 13, 18, and 19. In order to have a smooth steering, it's necessary to set different frequencies for left and right wheels. Therefore I'll use AD9833 to driver the A4988 motor driver modules.
 
 ## 2020 12 08
 I've created a ROS package to read MPU6050 data. I've calibrated the sensor for mounting bias. I've also created a complementary filter for the pitch angle.
